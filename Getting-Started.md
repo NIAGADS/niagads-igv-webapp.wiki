@@ -24,15 +24,19 @@
 Execute the following in the VSCode Terminal:
 
 ```
-cd /project/niagads-igv-webapp
+cd <project>/niagads-igv-webapp
 npm install
 npm start
 ```
+> where `<project>` is the full path to the directory containing the `niagads-igv-webapp` folder
 
 > NOTE: running it in the VSCode terminal or through the VSCode Run options will allow you to interactively `debug` your code by adding `breakpoints`, etc in VSCode itself
 
 ### "Production"
 
 ```
+cd <project>/niagads-igv-webapp
 npm run build
 ```
+
+
