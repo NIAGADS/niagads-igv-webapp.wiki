@@ -1,8 +1,6 @@
-# Getting Started
+# Setting up you development environment
 
-## Setting up you development environment
-
-### Clone the following projects from GitHub and add to your VSCode workspace
+## Clone the following projects from GitHub and add to your VSCode workspace
 
 * [niagads-igv-webapp](https://github.com/NIAGADS/niagads-igv-webapp)
 * [GenomicsDBWebsite](https://github.com/NIAGADS/GenomicsDBWebsite)
@@ -12,7 +10,9 @@
 
 > For the `NIAGADS/igv.js` project use the `NIAGADS-2.13.9` branch.
 
-#### Recommended VSCode Extensions
+## Recommended VSCode Extensions
 
 * [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode): code formatting
-* [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow): helps vi
+* [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow): helps visualize indentation levels
+* [Typescript Toolbox](https://marketplace.visualstudio.com/items?itemName=DSKWRK.vscode-generate-getter-setter)
+* [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
