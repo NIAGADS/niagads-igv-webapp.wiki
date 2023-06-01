@@ -16,3 +16,23 @@
 * [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow): helps visualize indentation levels
 * [Typescript Toolbox](https://marketplace.visualstudio.com/items?itemName=DSKWRK.vscode-generate-getter-setter)
 * [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
+
+## Running the niagads-igv-webapp
+
+### Development
+
+Execute the following in the VSCode Terminal:
+
+```
+cd /project/niagads-igv-webapp
+npm install
+npm start
+```
+
+> NOTE: running it in the VSCode terminal or through the VSCode Run options will allow you to interactively `debug` your code by adding `breakpoints`, etc in VSCode itself
+
+### "Production"
+
+```
+npm run build
+```
