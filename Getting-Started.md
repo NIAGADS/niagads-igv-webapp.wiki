@@ -20,7 +20,7 @@
 ## Helpful Tools / Tutorials
 
 * [JSON Editor Online](https://jsoneditoronline.org/)
-* [Debugging the Browser Tutorial](https://javascript.info/debugging-chrome)
+* [Debugging JavaScript in the Browser Tutorial](https://javascript.info/debugging-chrome)
 
 ## Running the niagads-igv-webapp
 
