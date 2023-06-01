@@ -17,6 +17,11 @@
 * [Typescript Toolbox](https://marketplace.visualstudio.com/items?itemName=DSKWRK.vscode-generate-getter-setter)
 * [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
 
+## Helpful Tools / Tutorials
+
+* [JSON Editor Online](https://jsoneditoronline.org/)
+* [Debugging the Browser Tutorial](https://javascript.info/debugging-chrome)
+
 ## Running the niagads-igv-webapp
 
 ### Development
