@@ -12,7 +12,7 @@
 
 > CORS error! @fossilfriend will make a work-around
 
-- [ ] Explore the code custom tracks (`VariantServiceTrack` and `GWASServiceTrack`).  Be able describe the general structure and give a brief outline of how they work
+- [ ] Explore the code custom tracks (`VariantServiceTrack` and `GWASServiceTrack`).  Be able to describe the general structure and give a brief outline of how they work
 
 - [ ] Do we need to use `lodash`? Review and replace with JavaScript native alternatives when possible; unless the JavaScript native solution is less elegant
   * This article may be of use: [Lodash in 2022](https://nicozerpa.com/lodash-underscore-necessary-or-obsolete/)
