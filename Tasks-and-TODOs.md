@@ -17,7 +17,7 @@
 - [ ] Do we need to use `lodash`? **TODO**: Review and replace with JavaScript native alternatives when possible; unless the JavaScript native solution is less elegant
   * This article may be of use: [Lodash in 2022](https://nicozerpa.com/lodash-underscore-necessary-or-obsolete/)
 
-- [ ] **TODO**: issue [#5](/NIAGADS/niagads-igv-webapp/issues/5)
+- [X] **TODO**: issue [#5](/NIAGADS/niagads-igv-webapp/issues/5)
 
 - [ ] Familiarize yourself with the [IGV documentation](https://github.com/igvteam/igv.js/wiki)
   * we are using `API 2.0`
