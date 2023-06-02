@@ -2,7 +2,7 @@
   * `IGVBrowser` component takes a `genome` option.  Based on its value, query the [data/_igvGenomes.ts](https://github.com/NIAGADS/niagads-igv-webapp/blob/main/data/_igvGenomes.ts) file to retrieve the reference genome information and then map to the data structure required by `igv`
   * Hint: search the `GenomicsDBWebsite` project (`*.tsx` files) for **referenceTrackConfig**
 
-- [ ] **TODO**: Add some track configurations to the `config` object in [data/_tracks.ts](https://github.com/NIAGADS/niagads-igv-webapp/blob/main/data/_tracks.ts)
+- [X] **TODO**: Add some track configurations to the `config` object in [data/_tracks.ts](https://github.com/NIAGADS/niagads-igv-webapp/blob/main/data/_tracks.ts)
   * Visit the [NIAGADS Genome Browser](https://www.niagads.org/genomics/app/visualizations/browser) and use the development/debugger tools to scrape track configs for the following tracks:
     * ADSP 17K Variants
     * IGAP 2019 GWAS Track
