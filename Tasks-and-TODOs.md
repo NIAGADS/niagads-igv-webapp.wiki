@@ -19,6 +19,12 @@
 
 - [ ] what's the difference between the `useEffect` and `useLayoutEffect`?
   * review hooks; focus on `useState`, `useMemo`, `useCallback` & the two above
+  * some reading about `memoization`
+    * [code camp - useMemo and useCallback](https://www.freecodecamp.org/news/memoization-in-javascript-and-react/)
+    * [memoization & performance](https://blog.bitsrc.io/understanding-memoization-in-javascript-to-improve-performance-2763ab107092)
+    * [useMemo vs React.memo](https://blog.logrocket.com/react-memo-vs-usememo/)
+
+
 
 
 
