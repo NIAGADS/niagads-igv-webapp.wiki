@@ -17,5 +17,7 @@
 
 - [ ] Explore the code custom tracks (`VariantServiceTrack` and `GWASServiceTrack`).  Be able to describe the general structure and give a brief outline of how they work
 
+- [ ] what's the difference between the `useEffect` and `useLayoutEffect`?
+
 
 
