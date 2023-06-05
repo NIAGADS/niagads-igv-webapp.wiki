@@ -18,7 +18,7 @@
 - [ ] Explore the code custom tracks (`VariantServiceTrack` and `GWASServiceTrack`).  Be able to describe the general structure and give a brief outline of how they work
 
 - [ ] what's the difference between the `useEffect` and `useLayoutEffect`?
-  * review hooks; focus on `useState`, `useMemo` & the two above
+  * review hooks; focus on `useState`, `useMemo`, `useCallback` & the two above
 
 
 
