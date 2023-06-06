@@ -8,7 +8,7 @@
     * Browser API
     * Events
 
-- [] Familiarize yourself with [Canvas](https://eloquentjavascript.net/17_canvas.html) and then the [`canvas2svg`](https://github.com/igvteam/igv.js/blob/1ad464e6ee8e4ea222dc4d975b38a9449fe3e552/js/canvas2svg.js) converter used by `igv.js` to render the genome browser view port and draw tracks.
+- [ ] Familiarize yourself with [Canvas](https://eloquentjavascript.net/17_canvas.html) and then the [`canvas2svg`](https://github.com/igvteam/igv.js/blob/1ad464e6ee8e4ea222dc4d975b38a9449fe3e552/js/canvas2svg.js) converter used by `igv.js` to render the genome browser view port and draw tracks.
   * Some additional (possible useful) links:
     * https://blog.logrocket.com/svg-vs-canvas/
     * https://www.w3schools.com/html/html5_canvas.asp
