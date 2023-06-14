@@ -1,12 +1,10 @@
 - [ ] Do we need to use `lodash`? **TODO**: Review and replace with JavaScript native alternatives when possible; unless the JavaScript native solution is less elegant
   * This article may be of use: [Lodash in 2022](https://nicozerpa.com/lodash-underscore-necessary-or-obsolete/)
 
-- [x] Familiarize yourself with the [IGV documentation](https://github.com/igvteam/igv.js/wiki)
-  * we are using `API 2.0`
-  * Read the following sections, paying close attention to configuration options & compare against the `NIAGADS IGVBrowser` code and/or review the [IGV Examples](https://igv.org/web/release/2.15.5/examples/)
-    * Browser Creation
-    * Browser API
-    * Events
+- [ ] Familiarize yourself with the IGV Parsers, see for example:
+  * https://github.com/igvteam/igv.js/blob/f96c5914e2068f1947f7fc46f0c7f945dbf6580d/js/gwas/gwasParser.js#L4
+  * https://github.com/igvteam/igv.js/blob/f96c5914e2068f1947f7fc46f0c7f945dbf6580d/js/gbk/genbank.js#L31
+
 
 - [ ] Familiarize yourself with [Canvas](https://eloquentjavascript.net/17_canvas.html) and then the [`canvas2svg`](https://github.com/igvteam/igv.js/blob/1ad464e6ee8e4ea222dc4d975b38a9449fe3e552/js/canvas2svg.js) converter used by `igv.js` to render the genome browser view port and draw tracks.
   * Some additional (possible useful) links:
