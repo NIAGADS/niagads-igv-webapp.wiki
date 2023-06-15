@@ -6,14 +6,14 @@
   * https://github.com/igvteam/igv.js/blob/f96c5914e2068f1947f7fc46f0c7f945dbf6580d/js/gbk/genbank.js#L31
 
 
-- [ ] Familiarize yourself with [Canvas](https://eloquentjavascript.net/17_canvas.html) and then the [`canvas2svg`](https://github.com/igvteam/igv.js/blob/1ad464e6ee8e4ea222dc4d975b38a9449fe3e552/js/canvas2svg.js) converter used by `igv.js` to render the genome browser view port and draw tracks.
+- [x] Familiarize yourself with [Canvas](https://eloquentjavascript.net/17_canvas.html) and then the [`canvas2svg`](https://github.com/igvteam/igv.js/blob/1ad464e6ee8e4ea222dc4d975b38a9449fe3e552/js/canvas2svg.js) converter used by `igv.js` to render the genome browser view port and draw tracks.
   * Some additional (possible useful) links:
     * https://blog.logrocket.com/svg-vs-canvas/
     * https://www.w3schools.com/html/html5_canvas.asp
     * https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial
     * https://github.com/gliffy/canvas2svg : possibly allow you to play w/canvas & canvas2svg outside of the igv project
 
-- [ ] Explore the code custom tracks (`VariantServiceTrack` and `GWASServiceTrack`).  Be able to describe the general structure and give a brief outline of how they work
+- [x] Explore the code custom tracks (`VariantServiceTrack` and `GWASServiceTrack`).  Be able to describe the general structure and give a brief outline of how they work
 
 - [x] what's the difference between the `useEffect` and `useLayoutEffect`?
   * review hooks; focus on `useState`, `useMemo`, `useCallback` & the two above
